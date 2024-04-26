@@ -1,1 +1,0 @@
-* Make and commit new mock fixtures whenever changing the data model.
