@@ -4,7 +4,7 @@
 * [Slippers](https://mitchel.me/slippers/)
 * [django-components](https://github.com/EmilStenstrom/django-components)
 
-# Examples, patterns, tips:
+# Examples, patterns, tips
 
 * [django-htmx-patterns repo](https://github.com/spookylukey/django-htmx-patterns)
 * [Tips for django-htmx](https://django-htmx.readthedocs.io/en/latest/tips.html)
