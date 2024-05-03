@@ -7,6 +7,7 @@
   * Puts every component thing into a python class: css, templates, static files. While it is possible to also import from files this is not the documented, preferred way.
   * Deeply dependent on alpine.js
   * Rewrites DOM
+  * Slow
  
 # Examples, patterns, tips
 
