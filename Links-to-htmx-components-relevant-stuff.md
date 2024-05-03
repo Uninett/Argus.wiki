@@ -2,18 +2,19 @@
 
 Only handles templates
 
-* [django-render-block](https://github.com/clokep/django-render-block)
-  * No javascript
-  * Need to update every view because using new function to render
-  * A block can not be repeated
-  * Defined inline
 * [django-template-partials](https://github.com/carltongibson/django-template-partials)
   * No javascript
   * Does not add syntax
   * Good thing: Two tags, "partial" and "partialdef", does not pollute templatetag namespace further
   * Partials can be reused by include
   * A partial can be repeated
-  * Can be defined inline and at the start
+  * Defined inline and at the start
+* [django-render-block](https://github.com/clokep/django-render-block)
+  * No javascript
+  * Does not add syntax
+  * Need to update every view because using new function to render
+  * A block can not be repeated
+  * Defined inline
 * [Slippers](https://mitchel.me/slippers/)
   * No javascript
   * Adds syntax
