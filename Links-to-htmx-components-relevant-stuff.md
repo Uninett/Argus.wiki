@@ -4,7 +4,10 @@
 * [Slippers](https://mitchel.me/slippers/)
 * [django-components](https://github.com/EmilStenstrom/django-components)
 * [Tetra](https://www.tetraframework.com/)
-
+  * Puts every component thing into a python class: css, templates, static files. While it is possible to also import from files this is not the documented, preferred way.
+  * Deeply dependent on alpine.js
+  * Rewrites DOM
+ 
 # Examples, patterns, tips
 
 * [django-htmx-patterns repo](https://github.com/spookylukey/django-htmx-patterns)
