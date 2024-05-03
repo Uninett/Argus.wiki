@@ -1,34 +1,50 @@
-# Components
+# Fragment handlers
 
+Only handles templates
+
+* [django-render-block](https://github.com/clokep/django-render-block)
+  * No javascript
+  * Need to update every view because using new function to render
+  * A block can not be repeated
+  * Defined inline
 * [django-template-partials](https://github.com/carltongibson/django-template-partials)
+  * No javascript
+  * Does not add syntax
+  * Good thing: Two tags, "partial" and "partialdef", does not pollute templatetag namespace further
+  * Partials can be reused by include
+  * A partial can be repeated
+  * Can be defined inline and at the start
 * [Slippers](https://mitchel.me/slippers/)
+  * No javascript
+  * Adds syntax
+  * Adds dynamic templatetags
+  * Bad thing: pollutes namespace, can clash with existing tags
+  * Bad thing: configured via yaml
+* [django-web-components](https://github.com/Xzya/django-web-components)
+  * No javascript
+  * Adds syntax
+  * Adds dynamic templatetags
+  * Adds syntax
+  * Template in separate file by default, can be incorporated directly via render-method
+  * Bad thing: pollutes namespace, can clash with existing tags
+
+# Component frameworks
+
+Bundles staticfiles with an actual component
+
 * [django-components](https://github.com/EmilStenstrom/django-components)
+  * No javascript
   * Does not live inside apps
   * Puts every component thing into the same folder
-    * css
-    * templates
-    * static files
-    * javascript
-
-    Needs its own staticfiles-finder in order to not treat templates as static files
+  * Bad thing: Needs its own staticfiles-finder in order to not treat templates as static files
   * Good thing: One tag "component", does not pollute templatetag namespace
-  * Can have everyrthing in a single file, in Python
+  * Can have everything in a single file, in Python
   * Needs updates to STATICFILES_DIRS
 
   Possibly incompatible with theming since staticfiles/templates cannot be overridden
-* [django-web-components](https://github.com/Xzya/django-web-components)
-  * No javascript
-  * Adds templatetags, adds to syntax
-  * Template in separate file by default, can be incorporated directly via render-method
-  * Bad thing: pollutes namespace, can clash with existing tags
 * [Tetra](https://www.tetraframework.com/)
-  * Puts every component thing into a python class:
-    * css
-    * templates
-    * static files
-    * javascript
-    
-    While it is possible to also import from files this is not the documented, preferred way.
+  * Javascript
+  * Puts every component thing into a python class. While it is possible to also import from files this is not the documented, preferred way.
   * Deeply dependent on alpine.js
   * Rewrites DOM
   * Slow
