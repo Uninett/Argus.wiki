@@ -25,7 +25,6 @@ Only handles templates
   * No javascript
   * Adds syntax
   * Adds dynamic templatetags
-  * Adds syntax
   * Template in separate file by default, can be incorporated directly via render-method
   * Bad thing: pollutes namespace, can clash with existing tags
 
