@@ -1,0 +1,1 @@
+* https://stackoverflow.com/questions/73237624/django-combine-listview-and-deleteview-to-use-with-htmx
