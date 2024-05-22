@@ -1,0 +1,1 @@
+https://github.com/photocrowd/django-cursor-pagination
